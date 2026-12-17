@@ -1,0 +1,20 @@
+name: Neon Dash 3D Custom Bots
+version: 1.0.0
+author: hlieb01
+
+bots:
+  - id: macro-recorder-bot
+    name: Macro Recorder & Replay Bot
+    author: hlieb01
+    version: 1.0.0
+    description: Анализирует уровень, пишет временный макрос в localStorage и проигрывает его с автоподстройкой
+    file: macro_bot.js
+    enabled: true
+
+  - id: safe-jump-bot
+    name: Safe Jump Bot
+    author: hlieb01
+    version: 1.0.0
+    description: Простой пример автобота на NeonDashAPI
+    file: safe_jump_bot.js
+    enabled: true
